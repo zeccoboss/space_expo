@@ -7,34 +7,28 @@ const getPlanets = async () => {
 		return [];
 	}
 };
-
 const renderPlanets = async () => {
 	const planetSlides = document.getElementById("planet-content");
-
 	const planets = await getPlanets();
 
-	planetSlides.innerHTML += planets
-		.map((planet, index) => {
-			return `
-			<li class="planet_card" id="planet-${`${planet.name}-${index}`}">
+	planetSlides.innerHTML = planets
+		.map(
+			(planet, index) => `
+			<li class="planet_card" id="planet-${planet.name}-${index}">
 				<figure class="planet_img_wrapper">
 					<img
 						src="${planet.image}"
 						alt="${planet.name}"
-						srcset=""
-						id="planet-${planet.name}"
 						class="planet_img"
-						height="250"
 						width="200"
+						height="250"
 						loading="lazy"
 					/>
-					<figcaption class="planet_caption">${planet.fact}</figcaption>
 				</figure>
 				<h3 class="planet_name">${planet.name}</h3>
 				<small class="planet_fact">${planet.fact}</small>
-			</li>
-		`;
-		})
+			</li>`,
+		)
 		.join("");
 };
 

@@ -12,24 +12,38 @@ const renderRandomFacts = async () => {
 	const factParagraph = document.getElementById("fact-paragraph");
 	const generateBtn = document.getElementById("generate-fact-btn");
 
-	const facts = await getRandomFacts(); // Array of facts fetched from json file
-	const fact = () => facts[Math.floor(Math.random() * facts.length)]; // Get a single random fact anytime this function is called
+	const facts = await getRandomFacts(); // array from your json file
+	if (!facts.length) return;
 
-	generateBtn.addEventListener("click", (_e) => {
-		factParagraph.innerHTML = ""; // Clear the p tag any time te button is clicked
+	let lastFact = factParagraph.textContent.trim();
+	let timerId = null; // lives outside the handler so each click can cancel the previous run
 
-		// Initialize the index to - 0
+	const pickFact = () => {
+		if (facts.length === 1) return facts[0];
+		let next;
+		do {
+			next = facts[Math.floor(Math.random() * facts.length)];
+		} while (next === lastFact); // never show the same fact twice in a row
+		return next;
+	};
+
+	generateBtn.addEventListener("click", () => {
+		clearInterval(timerId); // kill any typing that's still running
+
+		const chars = Array.from(pickFact()); // Array.from keeps emojis intact
+		lastFact = chars.join("");
+
 		let index = 0;
+		factParagraph.textContent = "";
+		factParagraph.classList.add("typing");
 
-		const factArray = Array.from(fact());
+		timerId = setInterval(() => {
+			index++;
+			factParagraph.textContent = chars.slice(0, index).join("");
 
-		const timer_id = setInterval(() => {
-			if (index !== factArray.length) {
-				factParagraph.innerHTML += factArray[index];
-				index++;
-			} else {
-				index = 0;
-				clearInterval(timer_id);
+			if (index === chars.length) {
+				clearInterval(timerId);
+				factParagraph.classList.remove("typing");
 			}
 		}, 25);
 	});

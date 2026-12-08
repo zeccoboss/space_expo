@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
@@ -13,12 +13,6 @@
 				<h1 class="logo">
 					<a href="/">Space Exploration</a>
 				</h1>
-
-				<!-- <div class="hambuger" id="hambuger">
-					<span class="hambuger_items"></span>
-					<span class="hambuger_items"></span>
-					<span class="hambuger_items"></span>
-				</div> -->
 
 				<nav class="nav">
 					<ul class="nav_list">
@@ -43,40 +37,6 @@
 						</li>
 					</ul>
 				</nav>
-
-				<!-- <div class="search_container">
-					<button
-						type="button"
-						id="toggle-search-btn"
-						class="toggle_search_btn"
-					>
-						Search
-					</button>
-					<input
-						type="search"
-						name="search"
-						id="search-input"
-						class="search_input"
-						placeholder="Search..."
-					/>
-				</div> -->
-
-				<!-- <div class="profile">
-					<svg
-						xmlns="http://www.w3.org/2000/svg"
-						width="40"
-						height="40"
-						fill="currentColor"
-						class="bi bi-person-circle"
-						viewBox="0 0 16 16"
-					>
-						<path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
-						<path
-							fill-rule="evenodd"
-							d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"
-						/>
-					</svg>
-				</div> -->
 			</header>
 
 			<section id="hero" class="hero">
@@ -95,51 +55,71 @@
 					<section id="intro" class="intro_section">
 						<h2>Intro</h2>
 
-						<p class="intro">
-							This site explores space missions, ans key discoveries that
-							shaped our understanding of the universe. Browse historic
-							nissions, learn quix facts, and exlore the solar system at
-							glance.
-						</p>
+						<div class="intro_grid">
+							<div class="intro_body">
+								<p class="intro_text">
+									This site explores space missions and the key
+									discoveries that shaped our understanding of the
+									universe.
+								</p>
+								<p class="intro_text">
+									Meet the planets of our solar system, read about
+									historic missions, and pick up a few quick facts
+									along the way.
+								</p>
+							</div>
+
+							<ul class="intro_stats">
+								<li><strong>8</strong><span>Planets</span></li>
+								<li><strong>5</strong><span>Sections</span></li>
+								<li><strong>∞</strong><span>Things to learn</span></li>
+							</ul>
+						</div>
 					</section>
 
 					<section id="planets" class="planet_slides">
 						<h2>Planets</h2>
+						<p class="section_lead">
+							Eight worlds, one star. Scroll sideways to meet each
+							planet.
+						</p>
 
 						<ul id="planet-content" class="planet_content">
 							<!-- All planet cards will be dinamically added -->
 						</ul>
 					</section>
 
-					<section id="fact" class="random_fact_wrapper">
-						<h3>Did you know?</h3>
+					<section class="random_fact_ctn">
+						<div id="fact" class="random_fact_wrapper">
+							<h3>Did you know?</h3>
 
-						<ul class="random_fact_content">
-							<li id="fact-paragraph" class="fact_paragraph">
-								Neutron stars can spin up to 600 times per second.
-							</li>
-						</ul>
+							<ul class="random_fact_content">
+								<li id="fact-paragraph" class="fact_paragraph">
+									Neutron stars can spin up to 600 times per second.
+								</li>
+							</ul>
 
-						<button id="generate-fact-btn" class="generate_fact_btn">
-							<span>Generate</span>
+							<button id="generate-fact-btn" class="generate_fact_btn">
+								<span>Generate</span>
 
-							<svg
-								xmlns="http://www.w3.org/2000/svg"
-								width="16"
-								height="16"
-								fill="currentColor"
-								class="bi bi-stars"
-								viewBox="0 0 16 16"
-							>
-								<path
-									d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"
-								/>
-							</svg>
-						</button>
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="16"
+									height="16"
+									fill="currentColor"
+									class="bi bi-stars"
+									viewBox="0 0 16 16"
+								>
+									<path
+										d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"
+									/>
+								</svg>
+							</button>
 
-						<p class="fact_info">
-							Click the button above to generate new fact!
-						</p>
+							<p class="fact_info">
+								Click the button above to generate new fact!
+							</p>
+						</div>
 					</section>
 
 					<section id="missions" class="missions_section">
@@ -149,14 +129,6 @@
 							<!-- All missions will be dinamically added -->
 						</ul>
 					</section>
-
-					<!-- <section id="news" class="news">
-						<h2>News</h2>
-
-						<ul class="news_content" id="news-content">
-							
-						</ul>
-					</section> -->
 
 					<section id="highlights" class="highlights">
 						<h2>Highlights</h2>
@@ -168,40 +140,27 @@
 				</article>
 			</main>
 
-			<footer id="foter" class="footer">
+			<footer id="footer" class="footer">
 				<div class="footer_content">
-					<section class="footer_description">
+					<section class="footer_brand">
 						<h3>Space Expo.</h3>
 						<p>Exploring space missions, planets, and discoveries.</p>
 					</section>
 
-					<section class="footer_nav_section">
+					<nav class="footer_col" aria-label="Footer">
 						<h4>Explore</h4>
-
 						<ul class="footer_nav">
-							<li class="footer_nav_list_items">
-								<a href="#intro" class="nav_links">About</a>
-							</li>
-
-							<li class="footer_nav_list_items">
-								<a href="#planets" class="nav_links">Planets</a>
-							</li>
-
-							<li class="footer_nav_list_items">
-								<a href="#fact" class="nav_links">Facts</a>
-							</li>
-
-							<li class="footer_nav_list_items">
-								<a href="#missions" class="nav_links">Missions</a>
-							</li>
-
-							<li class="footer_nav_list_items">
+							<li><a href="#intro" class="nav_links">About</a></li>
+							<li><a href="#planets" class="nav_links">Planets</a></li>
+							<li><a href="#fact" class="nav_links">Facts</a></li>
+							<li><a href="#missions" class="nav_links">Missions</a></li>
+							<li>
 								<a href="#highlights" class="nav_links">Highlights</a>
 							</li>
 						</ul>
-					</section>
+					</nav>
 
-					<section class="footer_section">
+					<section class="footer_col">
 						<h4>Credits</h4>
 						<p>Educational project built for learning purposes.</p>
 						<p>
@@ -212,7 +171,8 @@
 				</div>
 
 				<div class="footer_bottom">
-					<p>© 2025 Space Expo. Built by Daniel Abraham.</p>
+					<p>© 2025 Space Expo. Built by <strong>ZECCO</strong>.</p>
+					<a href="#header" class="nav_links">Back to top ↑</a>
 				</div>
 			</footer>
 		</div>
