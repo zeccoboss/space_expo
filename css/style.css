@@ -114,7 +114,7 @@ ul {
 
 .hero {
 	height: 51vh;
-	background-image: url("../assets/images/hero/hero_bg.png");
+	background-image: url("../assets/images/hero/hero-1400.jpg");
 	background-repeat: no-repeat;
 	background-position: center;
 	display: flex;
@@ -363,6 +363,7 @@ a.hero_link:hover {
 	border: none;
 	margin-bottom: 0.3rem;
 	display: inline-block;
+	cursor: pointer;
 }
 
 .fact_info {
